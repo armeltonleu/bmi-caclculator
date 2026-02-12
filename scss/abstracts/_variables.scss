@@ -1,0 +1,32 @@
+$spacing-0: 0;
+$spacing-100: 8px;
+$spacing-200: 16px;
+$spacing-300: 24px;
+$spacing-400: 32px;
+$spacing-500: 40px;
+$spacing-600: 48px;
+$spacing-700: 56px;
+$spacing-900: 72px;
+$spacing-1100: 88px;
+$spacing-1200: 96px;
+$spacing-1300: 104px;
+$spacing-1600: 128px;
+$spacing-1800: 144px;
+$gap: 32px;
+$colors-white: #ffffff;
+$colors-black: #000000;
+$colors-grey-300: #acc1de;
+$colors-grey-500: #5e6e85;
+$colors-blue-100: #e1e7fe;
+$colors-blue-300: #b3d3f1;
+$colors-blue-500: #345ff6;
+$colors-blue-900: #253347;
+
+$fontWeights: (
+  "normal": 400,
+  "medium": 500,
+  "semibold": 600,
+  "bold": 700
+);
+$tablet: 1024px;
+$mobile: 768px;

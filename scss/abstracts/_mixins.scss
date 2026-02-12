@@ -1,0 +1,43 @@
+@use "variables";
+
+@mixin flexCenter($flexDirection) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: $flexDirection;
+}
+
+@mixin textPreset($size, $weight, $lineHeight, $letterSpacing) {
+  font-size: $size;
+  font-weight: $weight;
+  line-height: $lineHeight;
+  letter-spacing: $letterSpacing;
+}
+
+@mixin textPreset1 {
+  @include textPreset(64px, 600, 110%, -5%);
+}
+@mixin textPreset2 {
+  @include textPreset(48px, 600, 110%, -5%);
+}
+@mixin textPreset3 {
+  @include textPreset(32px, 600, 110%, -5%);
+}
+@mixin textPreset4 {
+  @include textPreset(24px, 600, 29px, -5%);
+}
+@mixin textPreset5 {
+  @include textPreset(20px, 600, 150%, -5%);
+}
+@mixin textPreset6 {
+  @include textPreset(16px, 600, 150%, 0);
+}
+@mixin textPreset6Reg {
+  @include textPreset(64px, 400, 150%, 0);
+}
+@mixin textPreset7 {
+  @include textPreset(14px, 700, 150%, 0);
+}
+@mixin textPreset7Reg {
+  @include textPreset(14px, 400, 150%, 0);
+}

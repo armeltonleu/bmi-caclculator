@@ -1,0 +1,188 @@
+@use "./abstracts/index" as *;
+
+@use "./base/index";
+
+@use "./components/cards" as *;
+@use "./components/inputs";
+
+
+
+body {
+  background-color: $colors-white;
+  color: $colors-grey-500;
+  font-family: inter;
+}
+
+main {
+  height: 100vh;
+  position: relative;
+  /* @include flexCenter(column); */
+}
+
+.calc {
+  display: inline-block;
+  background-color: $colors-white;
+  padding: $spacing-400;
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 1px solid $colors-blue-100;
+  border-radius: $spacing_200;
+  box-shadow: 16px 32px 56px 0 #8FAECF25;
+  max-width: 554px;
+
+  &__inner {
+    margin-bottom: $gap;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  &__title {
+    @include textPreset4;
+    color: $colors-blue-900;
+    margin-bottom: $gap;
+  }
+
+  &__input--number {
+    width: 100%;
+    padding: $spacing-200 $spacing-300;
+    border: 1px solid $colors-grey-500;
+    border-radius: 12px;
+    @include textPreset4;
+    color: $colors-blue-900;
+
+    &::placeholder {
+      color: $colors-grey-500;
+    }
+  }
+
+  &__input--radio {
+    width: 31px;
+    height: 31px;
+    border: 1px solid $colors-grey-500;
+    cursor: pointer;
+    vertical-align: middle;
+
+    &:last-of-type {
+      margin: 0  0 $spacing-300 $spacing-300;
+    }
+  }
+
+  &__input-label--radio {
+    @include textPreset6;
+    margin: 5px 0 0 5px;
+    vertical-align: middle;
+  }
+
+  &__input-label--number {
+    @include textPreset7Reg;
+    display: block;
+    margin-bottom: $spacing-100;
+  }
+
+
+  &__tab-content {
+    display: none;
+
+    &--metric {
+      flex-direction: row;
+      gap: $spacing-300;
+    }
+
+    &--imperial {
+      flex-direction: column;
+      gap: $spacing-300;
+    }
+  }
+
+  &__input--radio:checked + label + .calc__tab-content {
+    display: flex;
+    order: 1;
+  }
+
+  &__input-wrapper {
+    display: flex;
+    gap: $spacing-300;
+  }
+
+  &__input-block-wrapper {
+    width: 100%;
+  }
+
+  &__input-group {
+    position: relative;
+    width: 100%;
+  }
+
+  &__input-unit {
+    position: absolute;
+    right: $spacing-300;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    @include textPreset4;
+    color: $colors-blue-500;
+  }
+
+  &__result-wrapper {
+    padding: $spacing-400;
+    background-color: $colors-blue-500;
+    color: $colors-white;
+    border-radius: 16px 999px 999px 16px;
+  }
+
+  &__instructions {
+    flex-direction: column;
+    row-gap: $spacing-200;
+  }
+
+  &__instructions-title {
+    @include textPreset4;
+  }
+
+  &__instructions-paragraph {
+    @include textPreset7Reg;
+  }
+
+  &__result {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+
+    & > div {
+      flex: 1;
+    }
+  }
+
+  &__result-numbers-wrapper {
+    display: flex;
+    flex-direction: column;
+    row-gap: $spacing-100;
+  }
+
+  &__result-numbers-label {
+    @include textPreset6;
+  }
+
+  &__result-numbers-value {
+    @include textPreset1;
+  }
+
+  &__result-suggestions-text {
+    @include textPreset7Reg;
+  }
+
+  &__result-suggestions-bold {
+    @include textPreset7;
+  }
+
+}
+
+.hide {
+  display: none;
+}
+
+.show {
+  display: flex;
+}

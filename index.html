@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="dist/main.css" />
+
+    <title>Frontend Mentor | Body Mass Index Calculator</title>
+  </head>
+  <body class="light">
+    <main>
+      <div id="calculator" class="calc">
+        <h1 class="calc__title">Enter your details below</h1>
+        <div class="calc__inner">
+          <input
+            type="radio"
+            name="units"
+            id="metric"
+            class="calc__input--radio"
+            checked="checked"
+          />
+          <label for="metric" class="calc__input-label--radio"> Metric </label>
+          <div class="calc__tab-content calc__tab-content--metric">
+            <div class="calc__input-block-wrapper">
+              <label
+                for="calc__metric--height"
+                class="calc__input-label--number"
+                >Height</label
+              >
+              <div class="calc__input-group">
+                <input
+                  type="number"
+                  autocomplete="off"
+                  min="1"
+                  name="calc_metric_height"
+                  placeholder="0"
+                  id="calc__metric--height"
+                  class="calc__input--number"
+                />
+                <span class="calc__input-unit">cm</span>
+              </div>
+            </div>
+            <div class="calc__input-block-wrapper">
+              <label
+                for="calc__metric--weight"
+                class="calc__input-label--number"
+                >Weight</label
+              >
+              <div class="calc__input-group">
+                <input
+                  type="number"
+                  autocomplete="off"
+                  min="1"
+                  name="calc_metric_weight"
+                  placeholder="0"
+                  id="calc__metric--weight"
+                  class="calc__input--number"
+                />
+                <span class="calc__input-unit">kg</span>
+              </div>
+            </div>
+          </div>
+
+          <input
+            type="radio"
+            name="units"
+            id="imperial"
+            class="calc__input--radio"
+          />
+          <label for="imperial" class="calc__input-label--radio">
+            Imperial
+          </label>
+          <div class="calc__tab-content calc__tab-content--imperial">
+            <div class="calc__input-block-wrapper">
+              <label
+                for="calc__imperial-height--ft"
+                class="calc__input-label--number"
+                >Height</label
+              >
+              <div class="calc__input-wrapper">
+                <div class="calc__input-group">
+                  <input
+                    type="number"
+                    autocomplete="off"
+                    min="1"
+                    name="calc__imperial-height--ft"
+                    placeholder="0"
+                    id="calc__imperial-height--ft"
+                    class="calc__input--number"
+                  />
+                  <span class="calc__input-unit">ft</span>
+                </div>
+                <div class="calc__input-group">
+                  <input
+                    type="number"
+                    autocomplete="off"
+                    min="1"
+                    name="calc_imperial_height--in"
+                    placeholder="0"
+                    id="calc__imperial-height--in"
+                    class="calc__input--number"
+                  />
+                  <span class="calc__input-unit">in</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc__input-block-wrapper">
+              <label
+                for="calc__imperial-weight--st"
+                class="calc__input-label--number"
+                >Weight</label
+              >
+              <div class="calc__input-wrapper">
+                <div class="calc__input-group">
+                  <input
+                    type="number"
+                    autocomplete="off"
+                    min="1"
+                    name="calc__imperial-weight--st"
+                    placeholder="0"
+                    id="calc__imperial-weight--st"
+                    class="calc__input--number"
+                  />
+                  <span class="calc__input-unit">st</span>
+                </div>
+                <div class="calc__input-group">
+                  <input
+                    type="number"
+                    autocomplete="off"
+                    min="1"
+                    name="calc_imperial_weight--lbs"
+                    placeholder="0"
+                    id="calc__imperial-weight--lbs"
+                    class="calc__input--number"
+                  />
+                  <span class="calc__input-unit">lbs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc__result-wrapper">
+          <div id="calc__instructions" class="calc__instructions show">
+            <h2 class="calc__instruction-title">Welcome</h2>
+            <p class="calc__instructions-paragraph">
+              Enter your height and weight and you’ll see your BMI result here
+            </p>
+          </div>
+
+          <div id="calc__result" class="calc__result hide">
+            <div class="calc__result-numbers-wrapper">
+              <p class="calc__result-numbers-label">Your BMI is...</p>
+              <p
+                id="calc__result-numbers-value"
+                class="calc__result-numbers-value"
+              >
+                23.4
+              </p>
+            </div>
+
+            <div class="calc__result-suggestions">
+              <p
+                id="calc__result-suggestions-text"
+                class="calc__result-suggestions-text"
+              >
+                Your BMI suggests you’re a healthy weight. Your ideal weight is
+                between
+                <span
+                  id="calc__result-suggestions-bold"
+                  class="calc__result-suggestions-bold"
+                  >63.3kgs - 85.2kgs.</span
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>
